@@ -1,5 +1,25 @@
 # Changelog
 
+## [3.1.0](https://github.com/rolehippie/kustomize/compare/v3.0.1...v3.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([ede1e7f](https://github.com/rolehippie/kustomize/commit/ede1e7f340d18723c88860f7faa64ec0434fb6ab))
+* automated release update [skip ci] ([64e17af](https://github.com/rolehippie/kustomize/commit/64e17af054f9235ef0a5eaee80fe684d343570b1))
+
+### Features
+
+* extend arch detection list to all available values ([055496c](https://github.com/rolehippie/kustomize/commit/055496ceb67173566947f757ef5f2463f054d588))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#141](https://github.com/rolehippie/kustomize/issues/141)) ([5e7fa58](https://github.com/rolehippie/kustomize/commit/5e7fa5808eccaf6566c42f2c3b00801b427b1bab))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#137](https://github.com/rolehippie/kustomize/issues/137)) ([92dc6a6](https://github.com/rolehippie/kustomize/commit/92dc6a66497c8394b7407239b3df17da821fcf24))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#138](https://github.com/rolehippie/kustomize/issues/138)) ([37c8b8c](https://github.com/rolehippie/kustomize/commit/37c8b8c024db40a3ef69f7ed1dbaabef1464bcf8))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#139](https://github.com/rolehippie/kustomize/issues/139)) ([823ed60](https://github.com/rolehippie/kustomize/commit/823ed603393bca83046e6fce5876d2bb051e1b0a))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#143](https://github.com/rolehippie/kustomize/issues/143)) ([3ccebb1](https://github.com/rolehippie/kustomize/commit/3ccebb1ae938557f67aea8340446200d8c1d2a4e))
+* **mise:** update dependency prek to v0.5.12 ([#140](https://github.com/rolehippie/kustomize/issues/140)) ([64be86f](https://github.com/rolehippie/kustomize/commit/64be86fcdf3f71377d3fe1760acec5070ccb39f4))
+* **mise:** update dependency prek to v0.6.0 ([#142](https://github.com/rolehippie/kustomize/issues/142)) ([a1285d4](https://github.com/rolehippie/kustomize/commit/a1285d41885fab28d42a66ded7ad4e097ab2887e))
+* **mise:** update dependency prek to v0.6.1 ([#144](https://github.com/rolehippie/kustomize/issues/144)) ([236381b](https://github.com/rolehippie/kustomize/commit/236381b07e4b9f588bdadabc9115ff1bd0d8a352))
+
 ## [3.0.1](https://github.com/rolehippie/kustomize/compare/v3.0.0...v3.0.1) (2026-11-16)
 
 * automated readme update [skip ci] ([37ff18b](https://github.com/rolehippie/kustomize/commit/37ff18b3fa27cbee05a9e1e0092f54d9bff01a55))
